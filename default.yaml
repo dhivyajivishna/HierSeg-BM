@@ -1,0 +1,19 @@
+seed: 42
+image_size: 224
+num_classes: 21
+num_lineages: 0
+num_maturation: 0
+batch_size: 8
+epochs: 40
+learning_rate: 0.0001 # Replace with actual experimental value
+weight_decay: 0.0001
+num_workers: 4
+early_stopping_patience: 8
+temperature: 0.07
+prototype_momentum: 0.99
+evidence_kl_weight: 0.001
+data:
+  train_csv: data/splits/train.csv
+  validation_csv: data/splits/validation.csv
+  test_csv: data/splits/test.csv
+  image_root: data/images
